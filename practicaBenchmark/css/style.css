@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+#pantalla {
+    width: 100vw;
+    height: 100vh;
+    background-color: #2b6cb0;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+}
+
+#error {
+    background-color: #555 !important;
+}
